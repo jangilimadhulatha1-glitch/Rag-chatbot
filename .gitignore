@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+data/pdfs/*.pdf
+data/knowledge_base.json
+data/manifest.json
+.venv/

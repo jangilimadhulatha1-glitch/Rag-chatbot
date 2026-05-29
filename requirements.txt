@@ -1,0 +1,11 @@
+# Core deps (install only if missing in your existing Python environment)
+streamlit
+python-dotenv
+pypdf
+langchain-core
+langchain-text-splitters
+langchain-groq
+langchain-openai
+openai
+groq
+numpy
